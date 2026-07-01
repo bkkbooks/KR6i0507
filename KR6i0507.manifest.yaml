@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR6i0507/v1
+canonical_location: https://kanripo.org/bkk/KR6i0507/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說無常經
+  identifiers:
+    alt_id:
+    - T17n0801
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0801.xml
+    old_id: T17n0801
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0507_000.yaml, hash: 'sha256:52502e31370413336f9ff0054518c9480e6617c6bdd8dc0e974c72cd85062820'}
+  - {seq: 1, filename: KR6i0507_001.yaml, hash: 'sha256:b88fd2e8cad549e91aba308713f3c9e8ec5a16f89adeb3f9a20880114363a4f1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0507_001.markers.yaml, hash: 'sha256:83a09d7cd67e7f357e7c875beb1ffed5390ccdec4f69110bd2c7d476f9bcbeb5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0507_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2081
+  label: 佛說無常經亦名三啟經
+  type: juan
+  level: 1
+hash: sha256:7d545b1cd29aa6dfd2ab078969f3ec464f34e002df946f5dadb25254cbbffca4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

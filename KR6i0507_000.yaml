@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0507/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說無常經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0801.xml
+    old_id: T17n0801
+hash: sha256:52502e31370413336f9ff0054518c9480e6617c6bdd8dc0e974c72cd85062820
