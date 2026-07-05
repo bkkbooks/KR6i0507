@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0507_000.yaml, hash: 'sha256:52502e31370413336f9ff0054518c9480e6617c6bdd8dc0e974c72cd85062820'}
-  - {seq: 1, filename: KR6i0507_001.yaml, hash: 'sha256:b88fd2e8cad549e91aba308713f3c9e8ec5a16f89adeb3f9a20880114363a4f1'}
+  - {seq: 1, filename: KR6i0507_001.yaml, hash: 'sha256:e8d02a5e7483263df5cbff1d363c243a1a53edcbb2e3550e8fccd00840f13bdc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0507_001.markers.yaml, hash: 'sha256:83a09d7cd67e7f357e7c875beb1ffed5390ccdec4f69110bd2c7d476f9bcbeb5'}
+  - {seq: 0, role: markers, filename: assets/KR6i0507_000.markers.yaml, hash: 'sha256:08a0da91535a9df100af162981d70c20e692db1f684a63311dfeece73fffbb33'}
+  - {seq: 1, role: markers, filename: assets/KR6i0507_001.markers.yaml, hash: 'sha256:099ff2994e0da4777d84b3fe6c48a960a4201f84d5d2e27036ef0563254e90eb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 佛說無常經亦名三啟經
   type: juan
   level: 1
-hash: sha256:7d545b1cd29aa6dfd2ab078969f3ec464f34e002df946f5dadb25254cbbffca4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:11051c85f90253eff080c4d3af9277b2b2d92284643bef1882e4a2aa9fe087d2
