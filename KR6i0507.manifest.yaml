@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0507/v1
 canonical_location: https://kanripo.org/bkk/KR6i0507/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說無常經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0507_000.yaml, hash: 'sha256:52502e31370413336f9ff0054518c9480e6617c6bdd8dc0e974c72cd85062820'}
-  - {seq: 1, filename: KR6i0507_001.yaml, hash: 'sha256:e8d02a5e7483263df5cbff1d363c243a1a53edcbb2e3550e8fccd00840f13bdc'}
+  - {seq: 1, filename: KR6i0507_001.yaml, hash: 'sha256:fb3f61f033b5dfa2cb139110cfaf84f78e4fb3fb2984a852c101b93c7e29c5a0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0507_000.markers.yaml, hash: 'sha256:08a0da91535a9df100af162981d70c20e692db1f684a63311dfeece73fffbb33'}
-  - {seq: 1, role: markers, filename: assets/KR6i0507_001.markers.yaml, hash: 'sha256:099ff2994e0da4777d84b3fe6c48a960a4201f84d5d2e27036ef0563254e90eb'}
+  - {seq: 1, role: markers, filename: assets/KR6i0507_001.markers.yaml, hash: 'sha256:97cdc167b6cd46843a397721b89c09bb871382ac80418abcae65c22daf38e8f5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 佛說無常經亦名三啟經
   type: juan
   level: 1
-hash: sha256:11051c85f90253eff080c4d3af9277b2b2d92284643bef1882e4a2aa9fe087d2
+hash: sha256:627bdcf27434d7765033f3651d4382e562abec96cffdb82976f12637e61de4a3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
